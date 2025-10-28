@@ -1,0 +1,15 @@
+name: local_storage_todos_api
+description: A Flutter implementation of the TodosApi that uses local storage.
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  meta: ^1.16.0
+  rxdart: ^0.28.0
+  shared_preferences: ^2.5.3
+  # include the todos_api package
+  todos_api:
+    path: ../todos_api

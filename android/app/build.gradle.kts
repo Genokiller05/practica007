@@ -61,16 +61,25 @@ android {
             dimension = "default"
             applicationIdSuffix = ""
             manifestPlaceholders["appName"] = "Javerage Todos"
+            flutter {
+                target = "lib/main_production.dart"
+            }
         }
         create("staging") {
             dimension = "default"
             applicationIdSuffix = ".stg"
             manifestPlaceholders["appName"] = "[STG] Javerage Todos"
+            flutter {
+                target = "lib/main_staging.dart"
+            }
         }
         create("development") {
             dimension = "default"
             applicationIdSuffix = ".dev"
             manifestPlaceholders["appName"] = "[DEV] Javerage Todos"
+            flutter {
+                target = "lib/main_development.dart"
+            }
         }
     }
 
@@ -83,9 +92,7 @@ android {
                 "proguard-rules.pro"
             )
         }
-        getByName("debug") {
-            signingConfig = signingConfigs.getByName("debug")
-        }
+        getByName("debug") {}
     }
 }
 
